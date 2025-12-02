@@ -1,0 +1,10 @@
+{
+  "projectId": "safetyflow-mwcollier-1",
+  "appId": "1:609610555708:web:441707f5bd7f26fe633e39",
+  "storageBucket": "safetyflow-mwcollier-1.firebasestorage.app",
+  "apiKey": "AIzaSyDG4Ovey1GO3IgneWDpFLdpaRHamomxnhM",
+  "authDomain": "safetyflow-mwcollier-1.firebaseapp.com",
+  "messagingSenderId": "609610555708",
+  "projectNumber": "609610555708",
+  "version": "2"
+}

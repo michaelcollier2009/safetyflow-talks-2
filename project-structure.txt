@@ -1,0 +1,24 @@
+
+/Users/michaelwilliamcollier/Documents/safetyflow-talks 2
+├── App.tsx
+├── __safetyflow_tree.txt
+├── __sf_codefiles.txt
+├── app.json
+├── assets
+├── firebase-config.txt
+├── firebase.ts
+├── firebaseConfig.ts
+├── firestore.rules
+├── index.ts
+├── node_modules
+├── package-lock.json
+├── package.json
+├── project-structure.txt
+├── src
+└── tsconfig.json
+
+directory: 3 file: 13
+
+
+
+[2K[1G
